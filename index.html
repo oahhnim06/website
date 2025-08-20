@@ -3,15 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hao</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div>
-        <h1 style="color:#FF4365">Login Page</h1>
-        <p style="color: red">dsajfshgjsfj</p>
-        <input type="email" name="" id="">
-        <input type="password" name="" id="">
-        <button>Login</button>
+    
+    <div class="topic">
+        <span>Quản lý phòng</span>
     </div>
+    <div class="container">
+        <div class="login">
+            <h2>Đăng nhập hệ thống</h1>
+            <div class="input">
+                <input type="text" id="username" placeholder="Tên người dùng"/>
+            </div>
+            <div class="input">
+                <input type="password" id="password" placeholder="Nhập mật khẩu"/>
+            </div>
+            <div>
+                <input type="checkbox"
+            id ="remember" />
+            <label for="remember">ghi nhớ đăng nhập</label>
+            </div>
+            <div class="button">
+                <button onclick="login()">Đăng nhập</button>
+        </div>
+        <div class="error" id="error-msg">sai tên hoặc mật khẩu</div>
+       <div class="button">
+         <div class="option">
+            <a href="#">Quên mật khẩu</a>
+            <a href="#">Đăng kí</a>
+        </div>
+       </div>
+    </div> 
+    <script src="DOM_script.js"></script>
 </body>
 </html>
